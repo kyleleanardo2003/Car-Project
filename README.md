@@ -32,10 +32,7 @@ cpdatabase    Bash: backup (dump + copy into backup_folder/)
 sortdb.pl     Perl: prints the table sorted by a column
 ```
 
-## Screenshots
-<!-- Add a screenshot: docs/screenshot.png -->
-
-## What I learned (draft for Kyle to edit)
+## What I learned 
 - Combining Python with Bash and Perl scripts through `subprocess`.
 - Basic SQLite schema design and parameterized queries.
 - Building a menu-driven command-line program.
