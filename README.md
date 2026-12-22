@@ -10,6 +10,12 @@ A command-line vehicle inventory system written in Python with SQLite, plus Bash
 - `searchfile` runs `awk` to find a word in a text file.
 - Bash scripts create the database table (`mkdatabase`), back it up (`cpdatabase`: SQL dump plus a copy of the `.db` file in `backup_folder/`), and bulk-insert 5 sample vehicles (`adddb`).
 
+## Known limitations: 
+- This was a class project focused on command-line basics, not security.
+- Passwords are stored in plain text and some commands pass user input to shell scripts, so it isn't safe for real use.
+- If I rebuilt it, I'd hash passwords (e.g. bcrypt) and use argument lists instead of building shell commands from input.
+
+
 ## Tech stack
 Python 3 (`sqlite3`, `json`, `subprocess`), SQLite, Bash, Perl, awk.
 
